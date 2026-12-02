@@ -30,6 +30,8 @@
 (setq use-package-always-ensure t)
 
 (use-package emacs
+  :init
+  (setq split-window-preferred-direction 'vertical)
   :custom
   (help-enable-variable-value-editing t)
   (dired-dwim-target t))
