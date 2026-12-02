@@ -35,7 +35,11 @@
   :custom
   (tab-always-indent 'complete)
   (help-enable-variable-value-editing t)
-  (dired-dwim-target t))
+  (dired-dwim-target t)
+  :bind (:map emacs-lisp-mode-map
+              ("C-c C-c" . #'eval-defun)
+         :map lisp-interaction-mode-map
+              ("C-c C-c" . #'eval-defun)))
 
 (global-set-key (kbd "M-o") 'other-window)
 
