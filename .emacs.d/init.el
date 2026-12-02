@@ -33,6 +33,7 @@
   :init
   (setq split-window-preferred-direction 'vertical)
   :custom
+  (tab-always-indent 'complete)
   (help-enable-variable-value-editing t)
   (dired-dwim-target t))
 
